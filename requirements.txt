@@ -1,0 +1,4 @@
+# Optional dependencies (the app launches using only Python's standard library)
+Pillow
+# Install tkinterdnd2 if you want drag-and-drop directly into the file list:
+# tkinterdnd2
